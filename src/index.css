@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500;600;700&family=Cormorant:ital,wght@1,300;1,400;1,500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #F8F5EF;
+  --color-warm-white: #FDFCFA;
+  --color-forest-deep: #1B3310;
+  --color-forest: #2A4D14;
+  --color-sage: #5C7A3A;
+  --color-sage-light: #8FAD65;
+  --color-gold: #C4943A;
+  --color-gold-light: #E8C97A;
+  --color-earth: #7A5C3A;
+  --color-text-primary: #1A1A14;
+  --color-text-secondary: #5A5A4A;
+  --color-text-muted: #9A9A88;
+  --color-border: #E8E2D8;
+  --color-border-light: #F0EDE6;
+
+  --font-sans: 'Jost', sans-serif;
+  --font-display: 'Playfair Display', serif;
+  --font-editorial: 'Cormorant', serif;
+}
+
+:root {
+  --cream: #F8F5EF;
+  --warm-white: #FDFCFA;
+  --forest-deep: #1B3310;
+  --forest: #2A4D14;
+  --sage: #5C7A3A;
+  --sage-light: #8FAD65;
+  --gold: #C4943A;
+  --gold-light: #E8C97A;
+  --earth: #7A5C3A;
+  --text-primary: #1A1A14;
+  --text-secondary: #5A5A4A;
+  --text-muted: #9A9A88;
+  --border: #E8E2D8;
+  --border-light: #F0EDE6;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--cream);
+  color: var(--text-primary);
+  font-family: 'Jost', sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+/* Intersection Observer fade-up items on scroll */
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Delay modifiers for sequential animations */
+.delay-100 { transition-delay: 100ms; }
+.delay-200 { transition-delay: 200ms; }
+.delay-300 { transition-delay: 300ms; }
+.delay-400 { transition-delay: 400ms; }
+.delay-500 { transition-delay: 500ms; }
+
+/* Custom ultra-smooth marquee animation */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  white-space: nowrap;
+  animation: marquee 30s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Hide scrollbars but keep functional horizontal scrolling for activity cards */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* Elegant selection colors */
+::selection {
+  background-color: var(--sage-light);
+  color: var(--forest-deep);
+}
+
+/* Custom interactive inputs selection/focus rules */
+input:focus, select:focus, textarea:focus {
+  border-color: var(--sage);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(92, 122, 58, 0.1);
+}
+
+/* Smooth zoom on hover for premium containers */
+.zoom-parent {
+  overflow: hidden;
+}
+.zoom-child {
+  transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.zoom-parent:hover .zoom-child {
+  transform: scale(1.05);
+}

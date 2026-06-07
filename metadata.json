@@ -1,0 +1,6 @@
+{
+  "name": "VSK Eco Forest Farm",
+  "description": "A luxury private villa rental and nature retreat in Karjat, Maharashtra, featuring mango orchards, a glowing pool, and premium amenities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
