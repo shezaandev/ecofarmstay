@@ -11,6 +11,10 @@ const FAQ_DATA: FaqItem[] = [
     answer: "Check-in is at 12:00 PM and check-out is at 11:00 AM. Early check-in or late check-out may be arranged based on availability — just let us know in advance."
   },
   {
+    question: "How does the per-person pricing work?",
+    answer: "We price per person rather than a flat property rate — weekdays are ₹1,500 per person per night, and weekends (Friday, Saturday, Sunday & public holidays) are ₹2,000 per person per night. The entire 3-acre estate remains exclusively yours regardless of group size. A minimum of 10 guests is recommended to make the most of the space."
+  },
+  {
     question: "How many guests can the property accommodate?",
     answer: "The property comfortably accommodates 15 to 25 guests. We have 3 AC master bedrooms with attached washrooms, plus 4 camping tents for additional guests."
   },
@@ -64,19 +68,19 @@ export default function FaqAccordion() {
       <div className="max-w-7xl mx-auto md:px-[56px] lg:px-[80px]">
         {/* Section Header */}
         <div className="text-center mb-16 max-w-2xl mx-auto fade-up delay-100">
-          <span 
+          <span
             className="font-sans text-[10px] md:text-[11px] font-semibold tracking-[3px] uppercase text-[var(--sage)] mb-4 inline-block"
             style={{ fontFamily: "'Jost', sans-serif" }}
           >
             BEFORE YOU BOOK
           </span>
-          <h2 
+          <h2
             className="font-display text-4xl md:text-[44px] font-light text-[var(--forest-deep)] tracking-tight leading-tight mb-4"
             style={{ fontFamily: "'Playfair Display', serif" }}
           >
             Questions, Answered.
           </h2>
-          <p 
+          <p
             className="font-sans text-[16px] text-[var(--text-secondary)] leading-relaxed"
             style={{ fontFamily: "'Jost', sans-serif", fontWeight: 300 }}
           >

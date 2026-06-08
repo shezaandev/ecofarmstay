@@ -12,7 +12,7 @@ export default function Pricing({ onBookClick }: PricingProps) {
       className="py-24 md:py-32 bg-[var(--forest-deep)] border-b border-[#0E1F09] text-white overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12">
-        
+
         {/* Section Header */}
         <div className="text-center mb-16 max-w-2xl mx-auto fade-up delay-100">
           <span className="font-sans text-[10px] md:text-[11px] font-semibold tracking-[3px] uppercase text-[var(--gold)] mb-4 inline-block">
@@ -22,7 +22,7 @@ export default function Pricing({ onBookClick }: PricingProps) {
             Honest Pricing. No Hidden Surprises.
           </h2>
           <p className="font-sans text-light text-sm md:text-base text-emerald-50/70">
-            Book the entire 3-acre private property. Rates are all-inclusive of our luxury outdoor pools, lawn activities, and snooker arenas. No hidden resort fees.
+            Priced per person, not per property. Rates are all-inclusive of our luxury outdoor pools, lawn activities, and snooker arenas. The more your group, the better the value. No hidden resort fees.
           </p>
         </div>
 
@@ -31,11 +31,10 @@ export default function Pricing({ onBookClick }: PricingProps) {
           {PRICING_PLANS.map((plan) => (
             <div
               key={plan.id}
-              className={`relative bg-[var(--warm-white)] rounded-[24px] p-8 md:p-12 text-[var(--text-primary)] flex flex-col justify-between transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 ${
-                plan.isPopular
+              className={`relative bg-[var(--warm-white)] rounded-[24px] p-8 md:p-12 text-[var(--text-primary)] flex flex-col justify-between transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 ${plan.isPopular
                   ? 'border-2 border-[var(--gold)] shadow-[0_20px_50px_rgba(196,148,58,0.15)] md:scale-102 z-10'
                   : 'border border-[var(--border)] shadow-xl'
-              }`}
+                }`}
               id={`pricing-card-${plan.id}`}
             >
               {/* Popularity Badge */}
@@ -67,6 +66,9 @@ export default function Pricing({ onBookClick }: PricingProps) {
                     / {plan.priceLabel}
                   </span>
                 </div>
+                <p className="font-sans text-[11px] text-[var(--sage)] font-semibold tracking-wide uppercase mt-1 mb-4">
+                  Min. 10 guests · Entire estate exclusively yours
+                </p>
 
                 {/* Small Description */}
                 <p className="font-sans text-light text-sm text-[var(--text-secondary)] mb-8 leading-relaxed">
@@ -94,11 +96,10 @@ export default function Pricing({ onBookClick }: PricingProps) {
               {/* Action Button CTA */}
               <button
                 onClick={onBookClick}
-                className={`w-full py-4 rounded-xl font-sans font-semibold text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 cursor-pointer ${
-                  plan.isPopular
+                className={`w-full py-4 rounded-xl font-sans font-semibold text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 cursor-pointer ${plan.isPopular
                     ? 'bg-[var(--gold)] hover:bg-[var(--gold-light)] text-[var(--forest-deep)] font-bold hover:shadow-lg shadow-[var(--gold)]/20'
                     : 'bg-[var(--forest-deep)] hover:bg-[var(--forest)] text-white hover:shadow-lg shadow-[var(--forest)]/10'
-                }`}
+                  }`}
                 id={`pricing-booking-btn-${plan.id}`}
               >
                 Secure Booking Window →
@@ -116,7 +117,7 @@ export default function Pricing({ onBookClick }: PricingProps) {
 
         {/* Add-ons Tiles Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 fade-up delay-100" id="pricing-addons">
-          
+
           {/* Tile 1 */}
           <div className="bg-[rgba(255,255,255,0.04)] border border-[rgba(255,255,255,0.08)] rounded-2xl p-6 hover:border-[rgba(232,201,122,0.3)] transition-colors group">
             <div className="text-2xl mb-4 text-[var(--gold)] flex items-center gap-3">

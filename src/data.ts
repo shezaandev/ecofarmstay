@@ -146,9 +146,9 @@ export const PRICING_PLANS: PricingPlan[] = [
     id: 'weekday',
     dayType: 'WEEKDAY RETREAT',
     title: 'Monday – Thursday',
-    price: '₹12,000',
-    priceLabel: 'per night stay',
-    description: 'Enjoy serene, quiet solitude in the foothills with uncompromised, exclusive access to the whole estate.',
+    price: '₹1,500',
+    priceLabel: 'per person / night',
+    description: 'Serene solitude in the Sahyadri foothills. Bring your group — the more the merrier, and the better the value.',
     features: [
       'Exclusive access to the 3 BHK AC Villa',
       'Private Swimming Pool (Glow-lit at night)',
@@ -156,7 +156,7 @@ export const PRICING_PLANS: PricingPlan[] = [
       'Tournament-grade Snooker table access',
       'Sleek Bluetooth speaker & Karaoke setup',
       'BBQ pavilion & bonfire firepit',
-      'Accommodates up to 15 guests (extra chargeable)',
+      'Minimum 10 guests recommended for best value',
       'Fully equipped self-use kitchen'
     ]
   },
@@ -164,9 +164,9 @@ export const PRICING_PLANS: PricingPlan[] = [
     id: 'weekend',
     dayType: 'WEEKEND GATEWAY',
     title: 'Friday – Sunday & Holidays',
-    price: '₹16,000',
-    priceLabel: 'per night stay',
-    description: 'Gather your family, group of friends or team. Fully loaded estate service to make your weekend memorable.',
+    price: '₹2,000',
+    priceLabel: 'per person / night',
+    description: 'Gather your family, group of friends, or team. Fully loaded estate service — priced per head so everyone shares the experience.',
     features: [
       'Entire estate exclusively yours',
       '3 BHK AC Villa + Outdoor Camping Tents',
@@ -175,7 +175,7 @@ export const PRICING_PLANS: PricingPlan[] = [
       'Tournament-grade Snooker & lawn games',
       'Mango orchard walks & outdoor swing platforms',
       'Complimentary estate lighting & bonfire setup',
-      'Accommodates up to 25 guests (extra chargeable)',
+      'Minimum 10 guests recommended for best value',
       'Dedicated on-site caretaker assistance'
     ],
     isPopular: true
