@@ -12,7 +12,7 @@ const FAQ_DATA: FaqItem[] = [
   },
   {
     question: "How does the per-person pricing work?",
-    answer: "We price per person rather than a flat property rate — weekdays are ₹1,500 per person per night, and weekends (Friday, Saturday, Sunday & public holidays) are ₹2,000 per person per night. The entire 3-acre estate remains exclusively yours regardless of group size. A minimum of 10 guests is recommended to make the most of the space."
+    answer: "We price per person rather than a flat property rate — weekdays are ₹1,500 per person per night, and weekends (Friday, Saturday, Sunday & public holidays) are ₹2,000 per person per night. The entire 3-acre estate remains exclusively yours regardless of group size. A minimum of 15 guests is recommended to make the most of the space."
   },
   {
     question: "How many guests can the property accommodate?",

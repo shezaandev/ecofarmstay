@@ -156,7 +156,7 @@ export const PRICING_PLANS: PricingPlan[] = [
       'Tournament-grade Snooker table access',
       'Sleek Bluetooth speaker & Karaoke setup',
       'BBQ pavilion & bonfire firepit',
-      'Minimum 10 guests recommended for best value',
+      'Minimum 15 guests recommended for best value',
       'Fully equipped self-use kitchen'
     ]
   },
@@ -175,7 +175,7 @@ export const PRICING_PLANS: PricingPlan[] = [
       'Tournament-grade Snooker & lawn games',
       'Mango orchard walks & outdoor swing platforms',
       'Complimentary estate lighting & bonfire setup',
-      'Minimum 10 guests recommended for best value',
+      'Minimum 15 guests recommended for best value',
       'Dedicated on-site caretaker assistance'
     ],
     isPopular: true

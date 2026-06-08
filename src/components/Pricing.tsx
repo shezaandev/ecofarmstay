@@ -67,7 +67,7 @@ export default function Pricing({ onBookClick }: PricingProps) {
                   </span>
                 </div>
                 <p className="font-sans text-[11px] text-[var(--sage)] font-semibold tracking-wide uppercase mt-1 mb-4">
-                  Min. 10 guests · Entire estate exclusively yours
+                  Min. 15 guests · Entire estate exclusively yours
                 </p>
 
                 {/* Small Description */}
